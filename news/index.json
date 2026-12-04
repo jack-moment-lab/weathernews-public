@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T12:50:01.817Z",
+ "updated_at": "2026-12-04T08:16:00.930Z",
  "countries": [
   "US",
   "JP",
@@ -14,19 +14,14 @@
  ],
  "files": [
   "US.en",
-  "US.ja",
-  "JP.ja",
+  "JP.en",
   "GB.en",
   "GB.ja",
   "CA.en",
   "CA.ja",
-  "AU.en",
   "AU.ja",
   "IN.en",
-  "IN.ja",
-  "SG.en",
   "SG.ja",
-  "TH.en",
   "TH.ja",
   "VN.en",
   "VN.ja",
