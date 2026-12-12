@@ -1,9 +1,11 @@
 {
- "updated_at": "2026-12-11T09:37:54.143Z",
+ "updated_at": "2026-12-12T03:06:57.877Z",
  "countries": [
   "US",
+  "JP",
   "GB",
   "CA",
+  "AU",
   "IN",
   "SG",
   "TH",
@@ -15,6 +17,7 @@
   "US.ja",
   "JP.en",
   "JP.ja",
+  "GB.en",
   "GB.ja",
   "CA.en",
   "CA.ja",
