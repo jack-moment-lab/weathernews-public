@@ -1,20 +1,17 @@
 {
- "updated_at": "2026-12-31T15:37:52.162Z",
+ "updated_at": "2026-12-31T21:46:03.339Z",
  "countries": [
   "US",
   "JP",
-  "GB",
   "CA",
   "AU",
   "IN",
   "SG",
-  "TH",
   "VN",
   "KH"
  ],
  "files": [
   "US.en",
-  "US.ja",
   "JP.en",
   "JP.ja",
   "GB.en",
